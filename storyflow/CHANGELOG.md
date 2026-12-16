@@ -6,7 +6,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## Unreleased
 
+### Requires
+
+- StoryFlow backend with `list-story-merge-requests` (WDVLP-1432, StoryFlow 2.200.0), and a guide whose section on the story key in git points to it. `/storyflow:guide` now loads when the question is whether a story's merge requests are merged and green, and relies on the served guide to name the tool.
+
 ### Changed
+
+- `/storyflow:guide` also loads when someone asks whether a story's merge requests are merged and their pipelines green. The guide served by StoryFlow points to `list-story-merge-requests`, which reads them live from GitLab for agency architects and admins. The README names merge requests among the toolset.
 
 - StoryFlow no longer has briefings: the story is the only way a customer hands in work, and every `*-briefing*` tool, `get-briefing-guidelines` and `get-briefing-to-stories-guidelines` are gone. The plugin description, `/storyflow:guide` and `/storyflow:setup` no longer name briefings, and the README lists only the guidelines StoryFlow still serves: `get-story-guidelines`, `get-pricing-guidelines` and `get-asset-documentation-guidelines`. No skill called a briefing tool, so this release works against a StoryFlow backend with and without them.
 

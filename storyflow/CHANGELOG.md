@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## Unreleased
 
+## 9.1.0 - 2026-12-16
+
 ### Requires
 
 - StoryFlow backend with `list-story-merge-requests` (WDVLP-1432, StoryFlow 2.200.0), and a guide whose section on the story key in git points to it. `/storyflow:guide` now loads when the question is whether a story's merge requests are merged and green, and relies on the served guide to name the tool.
